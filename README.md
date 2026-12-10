@@ -29,8 +29,6 @@ I am a computational biologist and molecular/cellular biologist (PhD, University
 ### 📄 Selected Publications & Research Outputs
 * **Decoding cell-class specific roles of non-coding variants in human retina**  
   *Scientific Reports* (2025) — Trained 18 cell-class-specific gapped *k*-mer SVM models on human retinal snATAC-seq data (>90% AUROC) to generate Variant Impact Prediction (VIP) scores validated against massively parallel reporter assays (MPRAs).
-* **Programming human cell type-specific gene expression via an atlas of AI-designed enhancers**  
-  *bioRxiv* (2025) — Collaborative study using deep neural networks trained on chromatin accessibility datasets to design and validate synthetic, cell-type-specific enhancers across human cell states and mammalian retina.
 * **Machine Learning Prediction of Non-Coding Variant Impact in Human Retinal *cis*-Regulatory Elements**  
   *Translational Vision Science & Technology* (2022) — Applied ML models and *in silico* saturation mutagenesis across ~47k human retinal CREs to prioritize regulatory variants in inherited visual disorders.
 * **Developmental changes in the accessible chromatin, transcriptome and Ascl1-binding correlate with the loss in Müller Glial regenerative potential**
